@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\willd\\source\\repos\\school\\maui\\MauiCalc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9E6AB0A7-6D71-D726-7749-DFEF7CDCCA17}|MauiCalc\\MauiCalc.csproj|c:\\users\\willd\\source\\repos\\school\\maui\\mauicalc\\mauicalc\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E6AB0A7-6D71-D726-7749-DFEF7CDCCA17}|MauiCalc\\MauiCalc.csproj|solutionrelative:mauicalc\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E6AB0A7-6D71-D726-7749-DFEF7CDCCA17}|MauiCalc\\MauiCalc.csproj|c:\\users\\willd\\source\\repos\\school\\maui\\mauicalc\\mauicalc\\calculatrice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E6AB0A7-6D71-D726-7749-DFEF7CDCCA17}|MauiCalc\\MauiCalc.csproj|solutionrelative:mauicalc\\calculatrice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E6AB0A7-6D71-D726-7749-DFEF7CDCCA17}|MauiCalc\\MauiCalc.csproj|c:\\users\\willd\\source\\repos\\school\\maui\\mauicalc\\mauicalc\\opcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E6AB0A7-6D71-D726-7749-DFEF7CDCCA17}|MauiCalc\\MauiCalc.csproj|solutionrelative:mauicalc\\opcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\willd\\source\\repos\\school\\maui\\MauiCalc\\MauiCalc\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MauiCalc\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\willd\\source\\repos\\school\\maui\\MauiCalc\\MauiCalc\\MainPage.xaml.cs",
+              "RelativeToolTip": "MauiCalc\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T20:15:28.926Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OpCode.cs",
+              "DocumentMoniker": "C:\\Users\\willd\\source\\repos\\school\\maui\\MauiCalc\\MauiCalc\\OpCode.cs",
+              "RelativeDocumentMoniker": "MauiCalc\\OpCode.cs",
+              "ToolTip": "C:\\Users\\willd\\source\\repos\\school\\maui\\MauiCalc\\MauiCalc\\OpCode.cs",
+              "RelativeToolTip": "MauiCalc\\OpCode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T20:40:56.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Calculatrice.cs",
+              "DocumentMoniker": "C:\\Users\\willd\\source\\repos\\school\\maui\\MauiCalc\\MauiCalc\\Calculatrice.cs",
+              "RelativeDocumentMoniker": "MauiCalc\\Calculatrice.cs",
+              "ToolTip": "C:\\Users\\willd\\source\\repos\\school\\maui\\MauiCalc\\MauiCalc\\Calculatrice.cs",
+              "RelativeToolTip": "MauiCalc\\Calculatrice.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAwwDQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T19:51:23.73Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

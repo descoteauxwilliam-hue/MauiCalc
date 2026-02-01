@@ -1,0 +1,271 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiCalc.MainPage">
+
+    <ScrollView >
+        <VerticalStackLayout
+            Padding="30, 30, 30, 0"
+            Spacing="25"
+            BackgroundColor="black"
+        >
+            <Label 
+                x:Name="LblResult"
+                Text="0"
+                TextColor="white"
+                FontSize="50"
+                MinimumHeightRequest="50"
+                HorizontalTextAlignment = "End"
+                VerticalTextAlignment = "Center"
+            />
+            
+            
+            <!-- Zone de boutton-->
+            <Grid 
+                ColumnDefinitions= "*,*,*,*" 
+                RowDefinitions   = "*,*,*,*,*"
+                ColumnSpacing="10"
+                RowSpacing="25"
+            >
+                
+                <!-- row 1 -->
+                <Button 
+                    Grid.Row="0" 
+                    Grid.Column="0"  
+                    Text="AC"
+                    BackgroundColor="#A5A5A5"
+                    CornerRadius="32"
+                    HeightRequest="68"
+                    FontSize="26"
+                    Clicked="ClickAC"
+                />
+                <Button 
+                    Grid.Row="0" 
+                    Grid.Column="1"  
+                    Text="1/x"
+                    BackgroundColor="#A5A5A5"
+                    TextColor="Black"
+                    CornerRadius="32"
+                    HeightRequest="68"
+                    FontSize="26"
+                    Clicked="ClickAsFraction"
+                />
+                <Button 
+                    Grid.Row="0"
+                    Grid.Column="2"
+                    Text="%"
+                    BackgroundColor= "#A5A5A5"
+                    TextColor="Black"
+                    CornerRadius="32"
+                    HeightRequest="68"
+                    FontSize="26"
+                    Clicked="ClickPercent"
+                />
+                <Button 
+                    Grid.Row="0" 
+                    Grid.Column="3"  
+                    Text="\"
+                    BackgroundColor= "#FF9F0A"
+                    TextColor="White"
+                    CornerRadius="32"
+                    HeightRequest="68"
+                    FontSize="26"
+                    Clicked="ClickDivision"
+                />
+
+                
+                <!-- row 2 -->
+                <Button 
+                    Grid.Row="1"
+                    Grid.Column="0"
+                    Text="7"
+                    BackgroundColor="#333333"
+                    TextColor="White"
+                    CornerRadius="32"
+                    HeightRequest="68"
+                    FontSize="26"
+                    Clicked="ClickNumber"
+                />
+                <Button 
+                    Grid.Row="1" 
+                    Grid.Column="1" 
+                    Text="8"
+                    BackgroundColor="#333333"
+                    TextColor="White"
+                    CornerRadius="32"
+                    HeightRequest="68"
+                    FontSize="26"
+                    Clicked="ClickNumber"
+                />
+                <Button 
+                    Grid.Row="1" 
+                    Grid.Column="2"  
+                    Text="9"
+                    BackgroundColor="#333333"
+                    TextColor="White"
+                    CornerRadius="32"
+                    HeightRequest="68"
+                    FontSize="26"
+                    Clicked="ClickNumber"
+                />
+                <Button
+                    Grid.Row="1"
+                    Grid.Column="3" 
+                    Text="x"
+                    BackgroundColor= "#FF9F0A"
+                    TextColor="White"
+                    CornerRadius="32"
+                    HeightRequest="68"
+                    FontSize="26"
+                    Clicked="ClickMultiply"
+                />
+
+
+                <!-- row 3 -->
+                <Button 
+                    Grid.Row="2" 
+                    Grid.Column="0" 
+                    Text="4"
+                    BackgroundColor="#333333"
+                    TextColor="White"
+                    CornerRadius="32"
+                    HeightRequest="68"
+                    FontSize="26"
+                    Clicked="ClickNumber"
+                />
+                <Button 
+                    Grid.Row="2"
+                    Grid.Column="1" 
+                    Text="5"
+                    BackgroundColor="#333333"
+                    TextColor="White"
+                    CornerRadius="32"
+                    HeightRequest="68"
+                    FontSize="26"
+                    Clicked="ClickNumber"
+                />
+                <Button
+                    Grid.Row="2"
+                    Grid.Column="2"
+                    Text="6"   
+                    BackgroundColor="#333333"
+                    TextColor="White"
+                    CornerRadius="32"
+                    HeightRequest="68"
+                    FontSize="26"
+                    Clicked="ClickNumber"
+                />
+                <Button 
+                    Grid.Row="2" 
+                    Grid.Column="3"
+                    Text="-"
+                    BackgroundColor= "#FF9F0A"
+                    TextColor="White"
+                    CornerRadius="32"
+                    HeightRequest="68"
+                    FontSize="26"
+                    Clicked="ClickMinus"
+                />
+
+                
+                <!-- row 4 -->
+                <Button
+                    Grid.Row="3" 
+                    Grid.Column="0" 
+                    Text="1"
+                    BackgroundColor="#333333"
+                    TextColor="White"
+                    CornerRadius="32"
+                    HeightRequest="68"
+                    FontSize="26"
+                    Clicked="ClickNumber"
+                />
+                <Button 
+                    Grid.Row="3"
+                    Grid.Column="1"
+                    Text="2"
+                    BackgroundColor="#333333"
+                    TextColor="White"
+                    CornerRadius="32"
+                    HeightRequest="68"
+                    FontSize="26"
+                    Clicked="ClickNumber"
+                />
+                <Button 
+                    Grid.Row="3" 
+                    Grid.Column="2" 
+                    Text="3"
+                    BackgroundColor="#333333"
+                    TextColor="White"
+                    CornerRadius="32"
+                    HeightRequest="68"
+                    FontSize="26"
+                    Clicked="ClickNumber"
+                />
+                <Button
+                    Grid.Row="3"
+                    Grid.Column="3" 
+                    Text="+"
+                    BackgroundColor= "#FF9F0A"
+                    TextColor="White"
+                    CornerRadius="32"
+                    HeightRequest="68"
+                    FontSize="26"
+                    Clicked="ClickAdd"
+                />
+
+
+                <!-- row 5 -->
+                <Button 
+                    Grid.Row="4"
+                    Grid.Column="0" 
+                    Text="+/-"
+                    BackgroundColor="#A5A5A5"
+                    TextColor="Black"
+                    CornerRadius="32"
+                    HeightRequest="68"
+                    FontSize="26"
+                    Clicked="ClickInverse"
+                />
+                <Button
+                    Grid.Row="4" 
+                    Grid.Column="1" 
+                    Text="0"
+                    BackgroundColor="#333333"
+                    TextColor="White"
+                    CornerRadius="32"
+                    HeightRequest="68"
+                    FontSize="26"
+                    Clicked="ClickNumber"
+                />
+                <Button 
+                    Grid.Row="4" 
+                    Grid.Column="2" 
+                    Text="."
+                    BackgroundColor="#333333"
+                    TextColor="White"
+                    CornerRadius="32"
+                    HeightRequest="68"
+                    FontSize="26"
+                    Clicked="ClickNumber"
+                />
+                <Button 
+                    Grid.Row="4" 
+                    Grid.Column="3" 
+                    Text="="
+                    BackgroundColor= "#FF9F0A"
+                    TextColor="White"
+                    CornerRadius="32"
+                    HeightRequest="68"
+                    FontSize="26"
+                    Clicked="ClickResult"
+                />
+
+            </Grid>
+
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
